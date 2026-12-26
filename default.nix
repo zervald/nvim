@@ -107,7 +107,8 @@ let
           clang-tools # clangd lsp
 
           ## cmake
-          cmake-lint
+          # cmake-format
+          # cmake-language-server
 
           ## Angular
           angular-language-server

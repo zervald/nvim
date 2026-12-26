@@ -29,13 +29,13 @@ let
   # pkgs passed to categoryDefinitions/packageDefinitions via
   # dependencyOverlays below.
   pkgOverrides = final: prev: {
-    asm-lsp = prev.asm-lsp.overrideAttrs (oldAttrs: {
-      nativeBuildInputs = (oldAttrs.nativeBuildInputs or [ ]) ++ [ final.pkg-config ];
-      buildInputs = (oldAttrs.buildInputs or [ ]) ++ [ final.zstd ];
-    });
-    tectonic-unwrapped = prev.tectonic-unwrapped.overrideAttrs (oldAttrs: {
-      buildInputs = (oldAttrs.buildInputs or [ ]) ++ [ final.aws-lc ];
-    });
+    # asm-lsp = prev.asm-lsp.overrideAttrs (oldAttrs: {
+    #   nativeBuildInputs = (oldAttrs.nativeBuildInputs or [ ]) ++ [ final.pkg-config ];
+    #   buildInputs = (oldAttrs.buildInputs or [ ]) ++ [ final.zstd ];
+    # });
+    # tectonic-unwrapped = prev.tectonic-unwrapped.overrideAttrs (oldAttrs: {
+    #   buildInputs = (oldAttrs.buildInputs or [ ]) ++ [ final.aws-lc ];
+    # });
   };
 
   dependencyOverlays = # (import ./overlays inputs) ++
@@ -114,7 +114,7 @@ let
           angular-language-server
 
           ## assembly
-          asm-lsp
+          # asm-lsp
 
           ## Json
           vscode-json-languageserver
